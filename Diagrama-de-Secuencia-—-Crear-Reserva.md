@@ -4,8 +4,7 @@ La funcionalidad más compleja implementada es **Crear Reserva**, porque integra
 validación de stock, construcción de una entidad con reglas (Builder), y notificación
 desacoplada mediante un mecanismo intercambiable (Factory).
 
-<img width="2000" height="1033" alt="flujo_reserva" src="https://github.com/user-attachments/assets/17c0f911-3ad9-4404-8ffb-ef8cff692f48" />
-
+<img width="2400" height="1837" alt="secuencia_crear_reserva" src="https://github.com/user-attachments/assets/53dac703-e0a8-4f5a-b5ae-0d3ccf7cf787" />
 
 ## Paso a paso
 
