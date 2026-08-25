@@ -3,13 +3,21 @@
 ## Estructura general
 
 relicta/ → Configuración del proyecto (settings, urls raíz, wsgi/asgi)
+
 reservas/ → App de dominio: Reservas, Órdenes, Pagos, Productos
+
 ├── domain/ → Lógica pura de construcción de entidades (Builder)
+
 ├── infra/ → Dependencias externas e integraciones (Factory)
+
 ├── models.py → Entidades de dominio (persistencia + validaciones mínimas)
+
 ├── serializers.py → Contratos de entrada/salida de la API (DRF)
+
 ├── services.py → Orquestación de reglas de negocio (Service Layer)
+
 ├── views.py → Capa de presentación (APIView, sin lógica de negocio)
+
 └── urls.py → Rutas propias de la app
 
 
